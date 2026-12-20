@@ -1,0 +1,18 @@
+# 機密與本機設定：一律不得提交（見 GDD §2.7，不論 repo 公開或私有）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+*secret*
+
+# 相依套件與建置產物
+node_modules/
+dist/
+
+# 本機工具與編輯器
+.DS_Store
+.vscode/
+.idea/
+*.log
