@@ -16,3 +16,10 @@ dist/
 .vscode/
 .idea/
 *.log
+
+# 測試與交付產物
+test-results/
+playwright-report/
+coverage/
+releases/
+*.zip

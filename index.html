@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>文明模擬沙盒 — 里程碑 1：地圖</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header id="toolbar">
+      <h1>文明模擬沙盒</h1>
+      <span class="badge">里程碑 1：地圖</span>
+      <label>種子
+        <input id="seed-input" type="text" value="dumpling" size="14" />
+      </label>
+      <button id="generate-btn" type="button">生成</button>
+      <button id="random-btn" type="button">隨機種子</button>
+      <label>尺寸
+        <select id="size-select">
+          <option value="128">128</option>
+          <option value="192" selected>192</option>
+          <option value="256">256</option>
+        </select>
+      </label>
+      <label>圖層
+        <select id="layer-select">
+          <option value="terrain" selected>地形</option>
+          <option value="habitability">宜居度</option>
+          <option value="elevation">高度</option>
+          <option value="moisture">濕度</option>
+          <option value="resources">資源</option>
+        </select>
+      </label>
+      <span id="map-stats" class="stats"></span>
+    </header>
+    <main>
+      <canvas id="map-canvas"></canvas>
+      <aside id="tile-info">
+        <h2>格資訊</h2>
+        <p class="hint">拖曳平移、滾輪縮放（以游標為中心）。移動游標或點選地圖查看該格。</p>
+        <dl id="tile-fields"></dl>
+        <p id="error-box" class="error" hidden></p>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

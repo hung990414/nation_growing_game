@@ -1,0 +1,27 @@
+{
+  "name": "nation-growing-game",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "文明模擬沙盒：看歷史自己長出來",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "report": "tsx scripts/generate-report.ts",
+    "perf": "tsx scripts/measure-perf.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

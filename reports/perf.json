@@ -1,0 +1,37 @@
+{
+  "environment": "Node v24.22.1 / linux x64（headless 瀏覽器，VM 環境）",
+  "generationMs": {
+    "128": {
+      "avg": 46.02116565000002,
+      "min": 26.416067000000112,
+      "max": 153.752211
+    },
+    "192": {
+      "avg": 60.84705970000007,
+      "min": 58.535937000000104,
+      "max": 63.49761699999999
+    },
+    "256": {
+      "avg": 117.56898219999991,
+      "min": 106.22767400000066,
+      "max": 257.0964219999996
+    }
+  },
+  "browsers": [
+    {
+      "engine": "Firefox",
+      "note": "Playwright headless",
+      "hash": "cba09b94",
+      "fps": 58.18000994530084
+    },
+    {
+      "engine": "WebKit",
+      "note": "WebKit 模擬測試，非實機 Safari",
+      "hash": "cba09b94",
+      "fps": 35.627135187896535
+    }
+  ],
+  "failures": [
+    "Chromium: browserType.launch: Executable doesn't exist at /home/hatch/.cache/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-linux64/chrome-headless-shell"
+  ]
+}
